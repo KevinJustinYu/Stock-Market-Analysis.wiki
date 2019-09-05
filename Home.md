@@ -1,4 +1,4 @@
-Welcome to the Stock-Market-Analysis wiki!
+Welcome to the Stock-Market-Analysis wiki! [IN PROGRESS]
 
 # market.py
 Functions
